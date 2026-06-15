@@ -1,0 +1,17 @@
+{
+  "name": "Opzenix",
+  "short_name": "Opzenix",
+  "description": "AI-Powered Engineering Intelligence Platform",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
